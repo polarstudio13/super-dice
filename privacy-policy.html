@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Super Dice — Privacy Policy</title>
-<!-- Privacy policy for "Super Dice" (com.defaultcompany.diceroll), Google Play requirement:
+<!-- Privacy policy for "Super Dice" (com.polar_studio.superdice), Google Play requirement:
      https://support.google.com/googleplay/android-developer/answer/9859455
      Hosted on GitHub Pages (repo `super-dice`, user polarstudio13); the URL also lives in
      the Play Console privacy policy field — keep the two in sync if the repo ever moves. -->
@@ -32,66 +32,103 @@
   <p class="sub">A casual physics dice game for Android<span class="updated">&nbsp;·&nbsp;last updated: 25 December 2026</span></p>
 
   <div class="card lede">
-    <strong>The short version:</strong> Super&nbsp;Dice collects <strong>no data at all</strong>.
-    It works fully offline, asks for no permissions, stores nothing on your device, and
-    sends nothing anywhere — there is no account, no analytics, no advertising and no
-    in-game purchase.
+    <strong>The short version:</strong> Super&nbsp;Dice itself collects <strong>no data</strong> —
+    no account, no analytics, no progress stored on your device, and nothing sent to us.
+    The only outside service it talks to is Google's <strong>Mobile Ads (AdMob) SDK</strong>,
+    which shows the single banner ad at the bottom of the screen; that SDK processes ad-related
+    device data under Google's own policies (section&nbsp;3). The game is otherwise fully
+    playable offline.
   </div>
 
   <h2>1. Who we are</h2>
   <p>This Privacy Policy describes how <strong>Super&nbsp;Dice</strong> (Android package
-  <code>com.defaultcompany.diceroll</code>, the “App”), developed and published by
+  <code>com.polar_studio.superdice</code>, the “App”), developed and published by
   <strong>Polar_Studio</strong>, treats data when you install and play the App.
-  Contact: see section&nbsp;6.</p>
+  Contact: see section&nbsp;7.</p>
 
   <h2>2. What the App stores and sends</h2>
   <p>Super&nbsp;Dice is a dice-rolling game played on a virtual table: swipe or shake to
   roll the dice, or use Cup&nbsp;Roll to hide them under a cup and reveal them when you
   choose. That is the whole game. Regarding your data:</p>
   <ul>
-    <li><strong>No personal data is collected.</strong> The App has no accounts, no sign-in,
-        no contact form and no developer-side server or database — we never see anything
-        about you or how you play.</li>
+    <li><strong>We collect nothing.</strong> The App has no accounts, no sign-in, no contact
+        form and no developer-side server or database — we never see anything about you or
+        how you play.</li>
     <li><strong>Nothing is stored on your device.</strong> The App keeps no settings, scores
         or progress files; your dice count and colour choices last for the current session
         only. Uninstalling the App removes every trace of it.</li>
-    <li><strong>No network access.</strong> The App requests no internet permission and
-        makes no network requests — it can be played fully offline, in airplane mode, with
-        data or Wi-Fi switched off.</li>
-    <li><strong>No permissions.</strong> The App requests no Android permissions of any
-        kind: no location, no storage, no camera, no microphone.</li>
-    <li><strong>No advertising or tracking.</strong> There are no ads, no ad SDK, no
-        advertising identifier, no analytics, no crash-reporting uploads and no tracking
-        or profiling of any kind.</li>
-    <li><strong>No purchases.</strong> The App is free of in-app purchases; nothing is
-        sold and no payment data is handled.</li>
+    <li><strong>No permissions beyond the network.</strong> The App requests the internet
+        permission, used solely to load the banner ad described in section&nbsp;3. It
+        requests no location, storage, camera or microphone permission.</li>
+    <li><strong>No tracking of your gameplay.</strong> There is no analytics, no crash-report
+        upload, no profiling of how you play, and no in-game purchase.</li>
   </ul>
 
-  <h2>3. Data deletion</h2>
-  <p>Because the App stores nothing and collects nothing, there is no data to request
-  deletion of. Removing the App from your device (or clearing its storage in Android
-  settings) deletes everything associated with it. If any future version of the App ever
-  adds stored data or a sign-in, this policy will be updated and a deletion route provided
-  before that version ships.</p>
+  <h3>Does the App need the internet?</h3>
+  <p>Only for the banner ad. The game itself — rolling, Cup&nbsp;Roll, colours — runs fully
+  offline; with the network off the dice still roll, the banner simply does not load.</p>
 
-  <h2>4. Children</h2>
+  <h2>3. Google Mobile Ads (AdMob) — the banner ad</h2>
+  <p>Super&nbsp;Dice shows <strong>one banner ad</strong> at the bottom of the screen, served
+  by the <strong>Google Mobile Ads SDK</strong>. The ad is not interactive with gameplay and
+  does not block the table. When the banner is requested, the SDK (outside the App, governed
+  by Google's own policies) may process certain information on your device, including:</p>
+  <ul>
+    <li>the Google <strong>Advertising ID</strong> (where enabled) and/or other device
+        identifiers;</li>
+    <li>device and app information: model, OS and app version, language, network/connection
+        type, screen size;</li>
+    <li>coarse location derived from your device's network information, where permitted by
+        your device's location settings (the App itself requests no location permission);</li>
+    <li>ad-interaction and measurement data (impressions, clicks) used by Google and
+        advertisers for targeting and reporting.</li>
+  </ul>
+  <p>Google may use this data to personalize ads. You can review and control this via
+  Google's ad personalization settings on your device (<a
+  href="https://support.google.com/answer/2662935">Ads Settings</a>,
+  <a href="https://policies.google.com/technologies/ads">How Google uses information from
+  ads</a>) or by resetting/limiting the advertising ID in your Android
+  <em>Settings&nbsp;→&nbsp;Privacy&nbsp;→&nbsp;Ads</em>. If you decline personalized ads,
+  contextual ads are still served.</p>
+  <p>For users in the EEA/UK, a consent notice presented by Google's consent management
+  platform (UMP) appears before ads are personalized, and choices made there apply to
+  Google's processing.</p>
+
+  <h2>4. Our legal bases in brief (EEA/UK)</h2>
+  <p>Where the GDPR or UK GDPR applies, our lawful basis for the (minimal, local) game
+  experience is the legitimate interest of providing the game to you; for Google's ad
+  processing, Google acts as the party obtaining your consent / processing under its own
+  terms, as described in section&nbsp;3.</p>
+
+  <h2>5. Data we don't collect, and data deletion</h2>
+  <ul>
+    <li><strong>We collect nothing.</strong> The App transmits no personal data to the
+        developer, and there is no developer-side database.</li>
+    <li><strong>Deletion:</strong> your local game data is deleted by <em>uninstalling the
+        App</em> (or clearing its storage in Android settings). Data processed by Google in
+        connection with the banner ad is handled under Google's account and advertising
+        settings (<a href="https://policies.google.com/privacy">Google's Privacy
+        Policy</a>).</li>
+    <li><strong>No sale of personal data</strong> (we sell none), and we do not use data for
+        profiling beyond Google's ad personalization described above.</li>
+  </ul>
+
+  <h2>6. Children</h2>
   <p>Super&nbsp;Dice is a casual game for a general audience. It collects no data from
-  anyone, including children, and contains no ads, external links or chat.</p>
+  anyone, including children; the banner ad is served by Google under the ad settings
+  described above.</p>
 
-  <h2>5. Changes to this policy</h2>
+  <h2>7. Changes &amp; contact</h2>
   <p>If this policy changes, the “last updated” date at the top changes with it, and the
-  updated policy is posted at the same URL. We will not make material changes that reduce
-  the privacy described above without updating this page.</p>
-
-  <h2>6. Contact</h2>
-  <p>Questions or complaints about privacy:</p>
+  updated policy is posted at the same URL. Questions or complaints about privacy:</p>
   <p class="card">Developer: <strong>Polar_Studio</strong><br>
-  App: Super&nbsp;Dice — <code>com.defaultcompany.diceroll</code><br>
+  App: Super&nbsp;Dice — <code>com.polar_studio.superdice</code><br>
   E-mail: <strong><a href="mailto:polar.studio13@gmail.com">polar.studio13@gmail.com</a></strong></p>
 
   <p class="foot">This page is the privacy policy for the Android app “Super Dice” and is
   linked from its Google Play store listing, as required by Google Play's Developer
-  Program Policies.</p>
+  Program Policies. Google-related links point to Google's own policy pages, which govern
+  the SDK behaviour described in section&nbsp;3.</p>
 </div>
 </body>
 </html>
